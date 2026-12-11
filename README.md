@@ -1,7 +1,6 @@
 # Projetos em Python — Chatbot com IA
 
-**Autor:** Kaiky Yoshio Ono Marins  
-**Categoria:** Python · Inteligência Artificial  
+**Categoria:** Python · Inteligência Artificial
 **Status:** Experimento de estudo
 
 ## Visão geral
@@ -27,5 +26,3 @@ Exemplo de chatbot executado no terminal. O programa envia mensagens para um mod
 O exemplo original está preservado em [MATERIAL-ORIGINAL.txt](./MATERIAL-ORIGINAL.txt). Antes de executar, instale a dependência `openai` e configure sua chave de API de forma segura no ambiente local. O trecho arquivado usa uma chave vazia como marcador e precisa dessa configuração para funcionar.
 
 **Segurança:** nunca grave chaves de API no código, no README ou em commits.
-
-© 2026 Kaiky Yoshio Ono Marins.
